@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 270" width="100%" role="img" aria-label="Skill bars with a light sweep">
 <defs><linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#0969da"/><stop offset="1" stop-color="#54aeff"/></linearGradient>
 <linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<clipPath id="c0"><rect x="250" y="90" width="378" height="12" rx="6"/></clipPath>
-<clipPath id="c1"><rect x="250" y="134" width="336" height="12" rx="6"/></clipPath>
-<clipPath id="c2"><rect x="250" y="178" width="294" height="12" rx="6"/></clipPath>
-<clipPath id="c3"><rect x="250" y="222" width="357" height="12" rx="6"/></clipPath>
+<clipPath id="c0"><rect x="395" y="90" width="284" height="12" rx="6"/></clipPath>
+<clipPath id="c1"><rect x="395" y="134" width="277" height="12" rx="6"/></clipPath>
+<clipPath id="c2"><rect x="395" y="178" width="258" height="12" rx="6"/></clipPath>
+<clipPath id="c3"><rect x="395" y="222" width="252" height="12" rx="6"/></clipPath>
 </defs>
 <rect x="1" y="1" width="798" height="268" rx="14" fill="#f6f8fa" stroke="#54aeff" stroke-width="2"/>
-<text x="30" y="46" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#0969da">What I Work With</text>
+<text x="28" y="46" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#0969da">What I Work With</text>
 <circle cx="772" cy="38" r="5" fill="#0969da"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
-<text x="30" y="100" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#1f2328">Android  ·  Kotlin</text>
-<rect x="250" y="90" width="420" height="12" rx="6" fill="#dce3ea"/>
-<rect x="250" y="90" width="378" height="12" rx="6" fill="url(#bar)"/>
-<rect x="180" y="90" width="70" height="12" fill="url(#sh)" clip-path="url(#c0)"><animate attributeName="x" values="180;628;628" keyTimes="0;0.55;1" calcMode="spline" keySplines=".4 0 .6 1;0 0 1 1" dur="3.6s" begin="0.0s" repeatCount="indefinite"/></rect>
+<text x="28" y="100" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#1f2328">Android &amp; Mobile  ·  Kotlin / Capacitor</text>
+<rect x="395" y="90" width="315" height="12" rx="6" fill="#dce3ea"/>
+<rect x="395" y="90" width="284" height="12" rx="6" fill="url(#bar)"/>
+<rect x="325" y="90" width="70" height="12" fill="url(#sh)" clip-path="url(#c0)"><animate attributeName="x" values="325;679;679" keyTimes="0;0.55;1" calcMode="spline" keySplines=".4 0 .6 1;0 0 1 1" dur="3.6s" begin="0.0s" repeatCount="indefinite"/></rect>
 <text x="770" y="101" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0969da">90%</text>
-<text x="30" y="144" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#1f2328">Web  ·  TypeScript</text>
-<rect x="250" y="134" width="420" height="12" rx="6" fill="#dce3ea"/>
-<rect x="250" y="134" width="336" height="12" rx="6" fill="url(#bar)"/>
-<rect x="180" y="134" width="70" height="12" fill="url(#sh)" clip-path="url(#c1)"><animate attributeName="x" values="180;586;586" keyTimes="0;0.55;1" calcMode="spline" keySplines=".4 0 .6 1;0 0 1 1" dur="3.6s" begin="0.35s" repeatCount="indefinite"/></rect>
-<text x="770" y="145" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0969da">80%</text>
-<text x="30" y="188" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#1f2328">Backend  ·  Firebase</text>
-<rect x="250" y="178" width="420" height="12" rx="6" fill="#dce3ea"/>
-<rect x="250" y="178" width="294" height="12" rx="6" fill="url(#bar)"/>
-<rect x="180" y="178" width="70" height="12" fill="url(#sh)" clip-path="url(#c2)"><animate attributeName="x" values="180;544;544" keyTimes="0;0.55;1" calcMode="spline" keySplines=".4 0 .6 1;0 0 1 1" dur="3.6s" begin="0.7s" repeatCount="indefinite"/></rect>
-<text x="770" y="189" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0969da">70%</text>
-<text x="30" y="232" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#1f2328">UI / UX  ·  Minimal Design</text>
-<rect x="250" y="222" width="420" height="12" rx="6" fill="#dce3ea"/>
-<rect x="250" y="222" width="357" height="12" rx="6" fill="url(#bar)"/>
-<rect x="180" y="222" width="70" height="12" fill="url(#sh)" clip-path="url(#c3)"><animate attributeName="x" values="180;607;607" keyTimes="0;0.55;1" calcMode="spline" keySplines=".4 0 .6 1;0 0 1 1" dur="3.6s" begin="1.05s" repeatCount="indefinite"/></rect>
-<text x="770" y="233" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0969da">85%</text>
+<text x="28" y="144" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#1f2328">Web &amp; Full-Stack  ·  TypeScript / React / Next.js</text>
+<rect x="395" y="134" width="315" height="12" rx="6" fill="#dce3ea"/>
+<rect x="395" y="134" width="277" height="12" rx="6" fill="url(#bar)"/>
+<rect x="325" y="134" width="70" height="12" fill="url(#sh)" clip-path="url(#c1)"><animate attributeName="x" values="325;672;672" keyTimes="0;0.55;1" calcMode="spline" keySplines=".4 0 .6 1;0 0 1 1" dur="3.6s" begin="0.35s" repeatCount="indefinite"/></rect>
+<text x="770" y="145" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0969da">88%</text>
+<text x="28" y="188" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#1f2328">Desktop Apps  ·  Rust / Tauri / Electron</text>
+<rect x="395" y="178" width="315" height="12" rx="6" fill="#dce3ea"/>
+<rect x="395" y="178" width="258" height="12" rx="6" fill="url(#bar)"/>
+<rect x="325" y="178" width="70" height="12" fill="url(#sh)" clip-path="url(#c2)"><animate attributeName="x" values="325;653;653" keyTimes="0;0.55;1" calcMode="spline" keySplines=".4 0 .6 1;0 0 1 1" dur="3.6s" begin="0.7s" repeatCount="indefinite"/></rect>
+<text x="770" y="189" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0969da">82%</text>
+<text x="28" y="232" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#1f2328">Backend, AI &amp; CI/CD  ·  Firebase / Gemini / Actions</text>
+<rect x="395" y="222" width="315" height="12" rx="6" fill="#dce3ea"/>
+<rect x="395" y="222" width="252" height="12" rx="6" fill="url(#bar)"/>
+<rect x="325" y="222" width="70" height="12" fill="url(#sh)" clip-path="url(#c3)"><animate attributeName="x" values="325;647;647" keyTimes="0;0.55;1" calcMode="spline" keySplines=".4 0 .6 1;0 0 1 1" dur="3.6s" begin="1.05s" repeatCount="indefinite"/></rect>
+<text x="770" y="233" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0969da">80%</text>
 </svg>
