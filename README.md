@@ -15,6 +15,7 @@
   <br />
 
   <a href="https://the-mehedihasan.vercel.app/"><img src="./assets/portfolio-badge.svg" height="34" alt="Portfolio — the-mehedihasan.vercel.app" /></a>
+  <a href="https://software-release-panel.vercel.app/"><img src="./assets/releases-badge.svg" height="34" alt="Software Releases — software-release-panel.vercel.app" /></a>
 </div>
 
 ## 👨💻 About Me
