@@ -44,63 +44,18 @@
 
 ## 🚀 Featured Projects
 
-<a href="https://github.com/mdmehedihasan3580/KOW">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-kow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-kow-light.svg" />
-    <img src="./assets/project-kow.svg" alt="KOW" width="100%" />
-  </picture>
-</a>
-
-<br />
-
-<a href="https://github.com/mdmehedihasan3580/DeskWell">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-deskwell.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-deskwell-light.svg" />
-    <img src="./assets/project-deskwell.svg" alt="DeskWell" width="100%" />
-  </picture>
-</a>
-
-<br />
-
-<a href="https://github.com/mdmehedihasan3580/Subline">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-subline.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-subline-light.svg" />
-    <img src="./assets/project-subline.svg" alt="Subline" width="100%" />
-  </picture>
-</a>
-
-<br />
-
-<a href="https://github.com/mdmehedihasan3580/flip-clock-app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-flip-clock.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-flip-clock-light.svg" />
-    <img src="./assets/project-flip-clock.svg" alt="Flip Clock App" width="100%" />
-  </picture>
-</a>
-
-<br />
-
-<a href="https://github.com/mdmehedihasan3580/Application-and-Software">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-application-software.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-application-software-light.svg" />
-    <img src="./assets/project-application-software.svg" alt="Application & Software" width="100%" />
-  </picture>
-</a>
-
-<br />
-
-<a href="https://the-mehedihasan.vercel.app/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-portfolio.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-portfolio-light.svg" />
-    <img src="./assets/project-portfolio.svg" alt="Portfolio" width="100%" />
-  </picture>
-</a>
+<p align="center">
+  <a href="https://github.com/mdmehedihasan3580/KOW"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-kow.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-kow-light.svg" /><img src="./assets/project-kow.svg" alt="KOW" width="49%" /></picture></a>
+  <a href="https://github.com/mdmehedihasan3580/DeskWell"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-deskwell.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-deskwell-light.svg" /><img src="./assets/project-deskwell.svg" alt="DeskWell" width="49%" /></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/mdmehedihasan3580/Subline"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-subline.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-subline-light.svg" /><img src="./assets/project-subline.svg" alt="Subline" width="49%" /></picture></a>
+  <a href="https://github.com/mdmehedihasan3580/flip-clock-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-flip-clock.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-flip-clock-light.svg" /><img src="./assets/project-flip-clock.svg" alt="Flip Clock App" width="49%" /></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/mdmehedihasan3580/Application-and-Software"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-application-software.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-application-software-light.svg" /><img src="./assets/project-application-software.svg" alt="Application & Software" width="49%" /></picture></a>
+  <a href="https://the-mehedihasan.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-portfolio.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-portfolio-light.svg" /><img src="./assets/project-portfolio.svg" alt="Portfolio" width="49%" /></picture></a>
+</p>
 
 ## 📫 Let’s Connect
 
