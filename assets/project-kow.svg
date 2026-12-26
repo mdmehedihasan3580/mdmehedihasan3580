@@ -1,24 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 140" width="100%" role="img" aria-label="KOW">
-<defs><clipPath id="pkc"><rect x="1" y="1" width="878" height="138" rx="14"/></clipPath>
-<linearGradient id="pks" gradientUnits="userSpaceOnUse" x1="-240" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#79c0ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/><animate attributeName="x1" values="-240;880;880" keyTimes="0;0.5;1" dur="7s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1120;1120" keyTimes="0;0.5;1" dur="7s" begin="0.6s" repeatCount="indefinite"/></linearGradient><linearGradient id="pksh" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#58a6ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></linearGradient>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 132" width="100%" role="img" aria-label="KOW">
+<defs><clipPath id="pkc"><rect x="1" y="1" width="428" height="130" rx="12"/></clipPath>
+<linearGradient id="pks" gradientUnits="userSpaceOnUse" x1="-160" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#79c0ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/><animate attributeName="x1" values="-160;430;430" keyTimes="0;0.5;1" dur="7s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="x2" values="0;590;590" keyTimes="0;0.5;1" dur="7s" begin="0.4s" repeatCount="indefinite"/></linearGradient><linearGradient id="pksh" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#58a6ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></linearGradient>
 <radialGradient id="pkg" cx="0" cy=".5" r="1"><stop offset="0" stop-color="#0969da" stop-opacity=".22"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></radialGradient></defs>
-<rect x="1" y="1" width="878" height="138" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
-<g clip-path="url(#pkc)"><rect width="520" height="140" fill="url(#pkg)"/><rect x="-240" y="1" width="240" height="138" fill="url(#pksh)" opacity=".06"><animate attributeName="x" values="-240;880;880" keyTimes="0;0.5;1" dur="7s" begin="0.6s" repeatCount="indefinite"/></rect></g><rect x="1" y="1" width="878" height="138" rx="14" fill="none" stroke="url(#pks)" stroke-width="2"/>
-<rect x="28" y="38" width="64" height="64" rx="16" fill="#0969da" fill-opacity=".13" stroke="#1f6feb" stroke-opacity=".55" stroke-width="1.5"/>
-<g transform="translate(60,70)"><g fill="none" stroke="#58a6ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4s" begin="0.6s" repeatCount="indefinite"/><rect x="-6" y="-14" width="12" height="19" rx="6"/><path d="M-12 -2a12 12 0 0 0 24 0M0 10v7M-6 17h12"/></g></g>
-<text x="116" y="56" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">KOW</text>
-<text x="852" y="40" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#58a6ff" fill-opacity=".85">DESKTOP · RUST / TAURI</text>
-<text x="116" y="82" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">Voice-to-organized-text Windows desktop app with global hotkey &amp; auto-paste</text>
-<rect x="116" y="96" width="52" height="24" rx="12" fill="#0969da" fill-opacity=".14" stroke="#1f6feb" stroke-opacity=".55"/>
-<text x="142.0" y="112" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#79b8ff">Rust</text>
-<rect x="176" y="96" width="80" height="24" rx="12" fill="#0969da" fill-opacity=".14" stroke="#1f6feb" stroke-opacity=".55"/>
-<text x="216.0" y="112" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#79b8ff">Tauri v2</text>
-<rect x="264" y="96" width="58" height="24" rx="12" fill="#0969da" fill-opacity=".14" stroke="#1f6feb" stroke-opacity=".55"/>
-<text x="293.0" y="112" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#79b8ff">React</text>
-<rect x="330" y="96" width="94" height="24" rx="12" fill="#0969da" fill-opacity=".14" stroke="#1f6feb" stroke-opacity=".55"/>
-<text x="377.0" y="112" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#79b8ff">TypeScript</text>
-<rect x="432" y="96" width="88" height="24" rx="12" fill="#0969da" fill-opacity=".14" stroke="#1f6feb" stroke-opacity=".55"/>
-<text x="476.0" y="112" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#79b8ff">Gemini AI</text>
-<circle cx="838" cy="96" r="16" fill="none" stroke="#30363d" stroke-width="1.5"/>
-<path d="M831 103L845 89M837 89H845V97" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0" dur="3s" repeatCount="indefinite"/></path>
+<rect x="1" y="1" width="428" height="130" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<g clip-path="url(#pkc)"><rect width="300" height="132" fill="url(#pkg)"/><rect x="-160" y="1" width="160" height="130" fill="url(#pksh)" opacity=".06"><animate attributeName="x" values="-160;430;430" keyTimes="0;0.5;1" dur="7s" begin="0.4s" repeatCount="indefinite"/></rect></g><rect x="1" y="1" width="428" height="130" rx="12" fill="none" stroke="url(#pks)" stroke-width="2"/>
+<rect x="18" y="18" width="46" height="46" rx="12" fill="#0969da" fill-opacity=".13" stroke="#1f6feb" stroke-opacity=".55" stroke-width="1.5"/>
+<g transform="translate(41,41)"><g fill="none" stroke="#58a6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" dur="4s" begin="0.4s" repeatCount="indefinite"/><rect x="-5" y="-11" width="10" height="15" rx="5"/><path d="M-9.5 -1.5a9.5 9.5 0 0 0 19 0M0 8v5M-5 13h10"/></g></g>
+<text x="76" y="38" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">KOW</text>
+<text x="412" y="28" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#58a6ff" fill-opacity=".85">DESKTOP · TAURI</text>
+<text x="18" y="82" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#8b949e">Voice-to-text Windows app with global hotkey &amp; auto-paste</text>
+<rect x="18" y="96" width="46" height="20" rx="10" fill="#0969da" fill-opacity=".14" stroke="#1f6feb" stroke-opacity=".55"/>
+<text x="41.0" y="109.5" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="10.5" fill="#79b8ff">Rust</text>
+<rect x="70" y="96" width="72" height="20" rx="10" fill="#0969da" fill-opacity=".14" stroke="#1f6feb" stroke-opacity=".55"/>
+<text x="106.0" y="109.5" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="10.5" fill="#79b8ff">Tauri v2</text>
+<rect x="148" y="96" width="53" height="20" rx="10" fill="#0969da" fill-opacity=".14" stroke="#1f6feb" stroke-opacity=".55"/>
+<text x="174.5" y="109.5" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="10.5" fill="#79b8ff">React</text>
+<circle cx="402" cy="106" r="12" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<path d="M397 111L407 101M401 101H407V107" fill="none" stroke="#58a6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;1.5 -1.5;0 0" dur="3s" repeatCount="indefinite"/></path>
 </svg>
