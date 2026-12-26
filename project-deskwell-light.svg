@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 140" width="100%" role="img" aria-label="DeskWell">
+<defs><clipPath id="pdc"><rect x="1" y="1" width="878" height="138" rx="14"/></clipPath>
+<linearGradient id="pds" gradientUnits="userSpaceOnUse" x1="-240" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#0969da" stop-opacity="0"/><stop offset=".5" stop-color="#54aeff"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/><animate attributeName="x1" values="-240;880;880" keyTimes="0;0.5;1" dur="7s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1120;1120" keyTimes="0;0.5;1" dur="7s" begin="1.2s" repeatCount="indefinite"/></linearGradient><linearGradient id="pdsh" x1="0" x2="1"><stop offset="0" stop-color="#0969da" stop-opacity="0"/><stop offset=".5" stop-color="#0969da"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></linearGradient>
+<radialGradient id="pdg" cx="0" cy=".5" r="1"><stop offset="0" stop-color="#0969da" stop-opacity=".08"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="878" height="138" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+<g clip-path="url(#pdc)"><rect width="520" height="140" fill="url(#pdg)"/><rect x="-240" y="1" width="240" height="138" fill="url(#pdsh)" opacity=".06"><animate attributeName="x" values="-240;880;880" keyTimes="0;0.5;1" dur="7s" begin="1.2s" repeatCount="indefinite"/></rect></g><rect x="1" y="1" width="878" height="138" rx="14" fill="none" stroke="url(#pds)" stroke-width="2"/>
+<rect x="28" y="38" width="64" height="64" rx="16" fill="#ddf4ff" stroke="#54aeff" stroke-opacity=".75" stroke-width="1.5"/>
+<g transform="translate(60,70)"><g fill="none" stroke="#0969da" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4s" begin="1.2s" repeatCount="indefinite"/><rect x="-17" y="-13" width="34" height="22" rx="4"/><path d="M-6 15h12M0 9v6M-11 -2h5l3 -5 4 10 3 -5h5"/></g></g>
+<text x="116" y="56" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#1f2328">DeskWell</text>
+<text x="852" y="40" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#0969da">CROSS-PLATFORM</text>
+<text x="116" y="82" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#59636e">Calm, local-first health &amp; screen-time companion for Windows &amp; Android</text>
+<rect x="116" y="96" width="94" height="24" rx="12" fill="#ddf4ff" stroke="#54aeff" stroke-opacity=".7"/>
+<text x="163.0" y="112" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#0969da">TypeScript</text>
+<rect x="218" y="96" width="110" height="24" rx="12" fill="#ddf4ff" stroke="#54aeff" stroke-opacity=".7"/>
+<text x="273.0" y="112" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#0969da">Rust / Tauri</text>
+<rect x="336" y="96" width="80" height="24" rx="12" fill="#ddf4ff" stroke="#54aeff" stroke-opacity=".7"/>
+<text x="376.0" y="112" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#0969da">Electron</text>
+<rect x="424" y="96" width="88" height="24" rx="12" fill="#ddf4ff" stroke="#54aeff" stroke-opacity=".7"/>
+<text x="468.0" y="112" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#0969da">Capacitor</text>
+<circle cx="838" cy="96" r="16" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<path d="M831 103L845 89M837 89H845V97" fill="none" stroke="#0969da" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0" dur="3s" repeatCount="indefinite"/></path>
+</svg>
