@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 140" width="100%" role="img" aria-label="Subline">
+<defs><clipPath id="psc"><rect x="1" y="1" width="878" height="138" rx="14"/></clipPath>
+<linearGradient id="pss" gradientUnits="userSpaceOnUse" x1="-240" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#79c0ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/><animate attributeName="x1" values="-240;880;880" keyTimes="0;0.5;1" dur="7s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1120;1120" keyTimes="0;0.5;1" dur="7s" begin="1.2s" repeatCount="indefinite"/></linearGradient><linearGradient id="pssh" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#58a6ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></linearGradient>
+<radialGradient id="psg" cx="0" cy=".5" r="1"><stop offset="0" stop-color="#0969da" stop-opacity=".22"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="878" height="138" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<g clip-path="url(#psc)"><rect width="520" height="140" fill="url(#psg)"/><rect x="-240" y="1" width="240" height="138" fill="url(#pssh)" opacity=".06"><animate attributeName="x" values="-240;880;880" keyTimes="0;0.5;1" dur="7s" begin="1.2s" repeatCount="indefinite"/></rect></g><rect x="1" y="1" width="878" height="138" rx="14" fill="none" stroke="url(#pss)" stroke-width="2"/>
+<rect x="28" y="38" width="64" height="64" rx="16" fill="#0969da" fill-opacity=".13" stroke="#1f6feb" stroke-opacity=".55" stroke-width="1.5"/>
+<g transform="translate(60,70)"><g fill="none" stroke="#58a6ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4s" begin="1.2s" repeatCount="indefinite"/><line x1="-13" y1="-5" x2="-13" y2="2"/><line x1="-6.5" y1="-10" x2="-6.5" y2="4"/><line x1="0" y1="-13" x2="0" y2="4"/><line x1="6.5" y1="-8" x2="6.5" y2="4"/><line x1="13" y1="-5" x2="13" y2="2"/><line x1="-13" y1="10" x2="3" y2="10"/><line x1="7" y1="10" x2="13" y2="10"/><line x1="-8" y1="14" x2="8" y2="14"/></g></g>
+<text x="116" y="56" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">Subline</text>
+<text x="852" y="40" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#58a6ff" fill-opacity=".85">AI MEDIA STUDIO</text>
+<text x="116" y="82" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">AI audio &amp; video subtitle studio with waveform timing &amp; SRT/VTT/ASS export</text>
+<rect x="116" y="96" width="94" height="24" rx="12" fill="#0969da" fill-opacity=".14" stroke="#1f6feb" stroke-opacity=".55"/>
+<text x="163.0" y="112" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#79b8ff">TypeScript</text>
+<rect x="218" y="96" width="80" height="24" rx="12" fill="#0969da" fill-opacity=".14" stroke="#1f6feb" stroke-opacity=".55"/>
+<text x="258.0" y="112" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#79b8ff">React 19</text>
+<rect x="306" y="96" width="52" height="24" rx="12" fill="#0969da" fill-opacity=".14" stroke="#1f6feb" stroke-opacity=".55"/>
+<text x="332.0" y="112" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#79b8ff">Vite</text>
+<rect x="366" y="96" width="88" height="24" rx="12" fill="#0969da" fill-opacity=".14" stroke="#1f6feb" stroke-opacity=".55"/>
+<text x="410.0" y="112" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#79b8ff">Gemini AI</text>
+<circle cx="838" cy="96" r="16" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<path d="M831 103L845 89M837 89H845V97" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0" dur="3s" repeatCount="indefinite"/></path>
+</svg>
