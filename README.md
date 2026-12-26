@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" alt="MD Mehedi Hasan — Android, Desktop (Rust/Tauri) & Full-Stack Web Developer" width="100%" />
+  <img src="./assets/banner.svg" alt="MD Mehedi Hasan — Android, Desktop (Rust/Tauri) & Full-Stack Web Developer" width="100%" />
 
   <br />
   <br />
@@ -14,40 +14,40 @@
 
   <br />
 
-  <a href="https://the-mehedihasan.vercel.app/"><img src="./portfolio-badge.svg" height="34" alt="Portfolio — the-mehedihasan.vercel.app" /></a>
+  <a href="https://the-mehedihasan.vercel.app/"><img src="./assets/portfolio-badge.svg" height="34" alt="Portfolio — the-mehedihasan.vercel.app" /></a>
 </div>
 
 ## 👨💻 About Me
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./about.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./about-light.svg" />
-  <img src="./about.svg" alt="About Me" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+  <img src="./assets/about.svg" alt="About Me" width="100%" />
 </picture>
 
 ## 🛠️ Tech Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./techstack.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./techstack-light.svg" />
-  <img src="./techstack.svg" alt="Tech Stack" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/techstack.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/techstack-light.svg" />
+  <img src="./assets/techstack.svg" alt="Tech Stack" width="100%" />
 </picture>
 
 ## 📊 Skills
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./skills.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./skills-light.svg" />
-  <img src="./skills.svg" alt="What I Work With" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg" />
+  <img src="./assets/skills.svg" alt="What I Work With" width="100%" />
 </picture>
 
 ## 🚀 Featured Projects
 
 <a href="https://github.com/mdmehedihasan3580/KOW">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./project-kow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./project-kow-light.svg" />
-    <img src="./project-kow.svg" alt="KOW" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-kow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-kow-light.svg" />
+    <img src="./assets/project-kow.svg" alt="KOW" width="100%" />
   </picture>
 </a>
 
@@ -55,9 +55,9 @@
 
 <a href="https://github.com/mdmehedihasan3580/DeskWell">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./project-deskwell.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./project-deskwell-light.svg" />
-    <img src="./project-deskwell.svg" alt="DeskWell" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-deskwell.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-deskwell-light.svg" />
+    <img src="./assets/project-deskwell.svg" alt="DeskWell" width="100%" />
   </picture>
 </a>
 
@@ -65,9 +65,9 @@
 
 <a href="https://github.com/mdmehedihasan3580/Subline">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./project-subline.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./project-subline-light.svg" />
-    <img src="./project-subline.svg" alt="Subline" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-subline.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-subline-light.svg" />
+    <img src="./assets/project-subline.svg" alt="Subline" width="100%" />
   </picture>
 </a>
 
@@ -75,9 +75,9 @@
 
 <a href="https://github.com/mdmehedihasan3580/flip-clock-app">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./project-flip-clock.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./project-flip-clock-light.svg" />
-    <img src="./project-flip-clock.svg" alt="Flip Clock App" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-flip-clock.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-flip-clock-light.svg" />
+    <img src="./assets/project-flip-clock.svg" alt="Flip Clock App" width="100%" />
   </picture>
 </a>
 
@@ -85,9 +85,9 @@
 
 <a href="https://github.com/mdmehedihasan3580/Application-and-Software">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./project-application-software.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./project-application-software-light.svg" />
-    <img src="./project-application-software.svg" alt="Application & Software" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-application-software.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-application-software-light.svg" />
+    <img src="./assets/project-application-software.svg" alt="Application & Software" width="100%" />
   </picture>
 </a>
 
@@ -95,9 +95,9 @@
 
 <a href="https://the-mehedihasan.vercel.app/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./project-portfolio.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./project-portfolio-light.svg" />
-    <img src="./project-portfolio.svg" alt="Portfolio" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-portfolio.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-portfolio-light.svg" />
+    <img src="./assets/project-portfolio.svg" alt="Portfolio" width="100%" />
   </picture>
 </a>
 
