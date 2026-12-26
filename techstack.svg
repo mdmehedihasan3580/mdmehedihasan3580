@@ -1,39 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 226" width="100%" role="img" aria-label="Tech Stack" xmlns:c2pa="http://c2pa.org/manifest">
-<defs><clipPath id="tc"><rect x="1" y="1" width="878" height="224" rx="14"/></clipPath>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 288" width="100%" role="img" aria-label="Tech Stack">
+<defs><clipPath id="tc"><rect x="1" y="1" width="878" height="286" rx="14"/></clipPath>
 <linearGradient id="ts" gradientUnits="userSpaceOnUse" x1="-240" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#79c0ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/><animate attributeName="x1" values="-240;880;880" keyTimes="0;0.5;1" dur="7s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1120;1120" keyTimes="0;0.5;1" dur="7s" begin="0.4s" repeatCount="indefinite"/></linearGradient><linearGradient id="tsh" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#58a6ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></linearGradient>
 <radialGradient id="tg" cx="0" cy=".5" r="1"><stop offset="0" stop-color="#0969da" stop-opacity=".2"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></radialGradient></defs>
-<rect x="1" y="1" width="878" height="224" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
-<g clip-path="url(#tc)"><rect width="520" height="226" fill="url(#tg)"/><rect x="-240" y="1" width="240" height="224" fill="url(#tsh)" opacity=".06"><animate attributeName="x" values="-240;880;880" keyTimes="0;0.5;1" dur="7s" begin="0.4s" repeatCount="indefinite"/></rect></g><rect x="1" y="1" width="878" height="224" rx="14" fill="none" stroke="url(#ts)" stroke-width="2"/>
-<text x="28" y="54" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#58a6ff" fill-opacity=".9">MOBILE</text>
-<rect x="210" y="33" width="96" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
-<circle cx="229" cy="50" r="5" fill="#7F52FF"/>
-<text x="244" y="55" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Kotlin</text>
-<rect x="318" y="33" width="105" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
-<circle cx="337" cy="50" r="5" fill="#3DDC84"/>
-<text x="352" y="55" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Android</text>
-<path d="M28 82H852" stroke="#21262d" stroke-width="1"/>
-<text x="28" y="117" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#58a6ff" fill-opacity=".9">WEB</text>
-<rect x="210" y="96" width="130" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
-<circle cx="229" cy="113" r="5" fill="#3178C6"/>
-<text x="244" y="118" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">TypeScript</text>
-<rect x="352" y="96" width="80" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
-<circle cx="371" cy="113" r="5" fill="#646CFF"/>
-<text x="386" y="118" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Vite</text>
-<rect x="444" y="96" width="105" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
-<circle cx="463" cy="113" r="5" fill="#339933"/>
-<text x="478" y="118" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Node.js</text>
-<rect x="561" y="96" width="71" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
-<circle cx="580" cy="113" r="5" fill="#f9f1e1"/>
-<text x="595" y="118" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Bun</text>
-<path d="M28 145H852" stroke="#21262d" stroke-width="1"/>
-<text x="28" y="180" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#58a6ff" fill-opacity=".9">CLOUD &amp; DEVOPS</text>
-<rect x="210" y="159" width="113" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
-<circle cx="229" cy="176" r="5" fill="#FFA000"/>
-<text x="244" y="181" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Firebase</text>
-<rect x="335" y="159" width="96" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
-<circle cx="354" cy="176" r="5" fill="#ffffff"/>
-<text x="369" y="181" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Vercel</text>
-<rect x="443" y="159" width="164" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
-<circle cx="462" cy="176" r="5" fill="#2088FF"/>
-<text x="477" y="181" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">GitHub Actions</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmNGZmM2UyYS0zZTdjLTRkOTItOTViMS0yZTdjNGVjYWZjYzUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPQe6G3+Zj3M+rguIjuBwAgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozMGRlNDVjNy1iZGRjLTQ3NjctYjZmZi1lOWRkMDNlM2YxMjBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo0dJfgdnlJcfCx+o32bMMywAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggMnPmPn+ZeyltOmD2PnXw/1Q05wkHvHVjMOezvunW2u2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJyLkC0qBLAK5qy/uw91FDAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMWyMf+6Yw/pRISkz0iU1lCprj+dSZtbRAlj4efiAaVvZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQ/eZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmY0ZmYzZTJhLTNlN2MtNGQ5Mi05NWIxLTJlN2M0ZWNhZmNjNS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZhMDQzZjc3LWJkZjktNGEwNy04YzgyLTdhOTgzNDAzYzNjY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAyc+Y+f5l7KW06YPY+dfD/VDTnCQe8dWMw57O+6dba7aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggvDSJeEQaW3uWG+7JBkX3oxBSvelabMm+CdTH3hwuSwyiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggsCTpywtI43e8DfJVof9xAKWps59VqyFD6eOnsV8Bg6Z0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAjYVW8IYGxnZuBDI6dY5u77UN6KBTv8jR0PV7n5rQxGpdSN5D1P2sBvErzr3xOcDjc7mdtOl3umSydtr6an9J0=</c2pa:manifest></metadata></svg>
+<rect x="1" y="1" width="878" height="286" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<g clip-path="url(#tc)"><rect width="520" height="288" fill="url(#tg)"/><rect x="-240" y="1" width="240" height="286" fill="url(#tsh)" opacity=".06"><animate attributeName="x" values="-240;880;880" keyTimes="0;0.5;1" dur="7s" begin="0.4s" repeatCount="indefinite"/></rect></g><rect x="1" y="1" width="878" height="286" rx="14" fill="none" stroke="url(#ts)" stroke-width="2"/>
+<text x="28" y="52" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#58a6ff" fill-opacity=".9">MOBILE &amp; DESKTOP</text>
+<rect x="210" y="31" width="96" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="229" cy="48" r="5" fill="#7F52FF"/>
+<text x="244" y="53" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Kotlin</text>
+<rect x="318" y="31" width="84" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="337" cy="48" r="5" fill="#CE422B"/>
+<text x="352" y="53" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Rust</text>
+<rect x="414" y="31" width="88" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="433" cy="48" r="5" fill="#24C8DB"/>
+<text x="448" y="53" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Tauri</text>
+<rect x="514" y="31" width="105" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="533" cy="48" r="5" fill="#3DDC84"/>
+<text x="548" y="53" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Android</text>
+<rect x="631" y="31" width="118" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="650" cy="48" r="5" fill="#119EFF"/>
+<text x="665" y="53" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Capacitor</text>
+<path d="M28 80H852" stroke="#21262d" stroke-width="1"/>
+<text x="28" y="115" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#58a6ff" fill-opacity=".9">WEB &amp; UI</text>
+<rect x="210" y="94" width="130" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="229" cy="111" r="5" fill="#3178C6"/>
+<text x="244" y="116" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">TypeScript</text>
+<rect x="352" y="94" width="92" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="371" cy="111" r="5" fill="#61DAFB"/>
+<text x="386" y="116" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">React</text>
+<rect x="456" y="94" width="102" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="475" cy="111" r="5" fill="#ffffff"/>
+<text x="490" y="116" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Next.js</text>
+<rect x="570" y="94" width="80" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="589" cy="111" r="5" fill="#646CFF"/>
+<text x="604" y="116" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Vite</text>
+<rect x="662" y="94" width="144" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="681" cy="111" r="5" fill="#38BDF8"/>
+<text x="696" y="116" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Tailwind CSS</text>
+<path d="M28 142H852" stroke="#21262d" stroke-width="1"/>
+<text x="28" y="177" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#58a6ff" fill-opacity=".9">BACKEND &amp; AI</text>
+<rect x="210" y="156" width="105" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="229" cy="173" r="5" fill="#339933"/>
+<text x="244" y="178" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Node.js</text>
+<rect x="327" y="156" width="71" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="346" cy="173" r="5" fill="#f9f1e1"/>
+<text x="361" y="178" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Bun</text>
+<rect x="410" y="156" width="104" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="429" cy="173" r="5" fill="#8b949e"/>
+<text x="444" y="178" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Express</text>
+<rect x="526" y="156" width="113" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="545" cy="173" r="5" fill="#FFA000"/>
+<text x="560" y="178" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Firebase</text>
+<rect x="651" y="156" width="122" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="670" cy="173" r="5" fill="#8E75B2"/>
+<text x="685" y="178" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Gemini AI</text>
+<path d="M28 204H852" stroke="#21262d" stroke-width="1"/>
+<text x="28" y="239" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#58a6ff" fill-opacity=".9">TOOLS &amp; DEVOPS</text>
+<rect x="210" y="218" width="126" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="229" cy="235" r="5" fill="#F7DF1E"/>
+<text x="244" y="240" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">JavaScript</text>
+<rect x="348" y="218" width="124" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="367" cy="235" r="5" fill="#5865F2"/>
+<text x="382" y="240" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Discord.js</text>
+<rect x="484" y="218" width="96" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="503" cy="235" r="5" fill="#ffffff"/>
+<text x="518" y="240" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Vercel</text>
+<rect x="592" y="218" width="164" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+<circle cx="611" cy="235" r="5" fill="#2088FF"/>
+<text x="626" y="240" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">GitHub Actions</text>
+</svg>
