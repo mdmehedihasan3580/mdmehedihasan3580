@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 342 28" width="342" height="28" role="img" aria-label="Releases: software-release-panel.vercel.app">
+<defs>
+<clipPath id="bc"><rect width="342" height="28" rx="6"/></clipPath>
+<linearGradient id="bl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a2540"/><stop offset="1" stop-color="#0f355e"/></linearGradient>
+<linearGradient id="br" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0969da"/><stop offset="1" stop-color="#1f6feb"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".24"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="bd" gradientUnits="userSpaceOnUse" x1="-100" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#388bfd" stop-opacity=".45"/><stop offset=".5" stop-color="#a5d6ff"/><stop offset="1" stop-color="#388bfd" stop-opacity=".45"/><animate attributeName="x1" values="-100;362;362" keyTimes="0;0.55;1" dur="4.5s" repeatCount="indefinite"/><animate attributeName="x2" values="0;462;462" keyTimes="0;0.55;1" dur="4.5s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<g clip-path="url(#bc)">
+<rect width="100" height="28" fill="url(#bl)"/>
+<rect x="100" width="242" height="28" fill="url(#br)"/>
+<path d="M100 0V28" stroke="#58a6ff" stroke-opacity=".4" stroke-width="1"/>
+<g fill="none" stroke="#58a6ff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M16.5 8.5V16M13.5 13.5L16.5 16.5L19.5 13.5M11.5 19H21.5" stroke-width="1.4"/>
+</g>
+<text x="27" y="18" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing=".8" fill="#e6edf3">RELEASES</text>
+<circle cx="113" cy="14" r="5" fill="none" stroke="#3fb950" stroke-width="1"><animate attributeName="r" values="3.5;6.5;3.5" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0;.8" dur="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="113" cy="14" r="3" fill="#3fb950"/>
+<text x="123" y="17.8" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.8" font-weight="700" letter-spacing=".1" fill="#ffffff">software-release-panel.vercel.app</text>
+<path d="M325 17.5L332 10.5M327.5 10.5H332V15" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+<rect x="-90" y="0" width="70" height="28" fill="url(#sh)" transform="skewX(-18)"><animate attributeName="x" values="-90;382;382" keyTimes="0;0.55;1" dur="4.5s" repeatCount="indefinite"/></rect>
+</g>
+<rect x=".5" y=".5" width="341" height="27" rx="6" fill="none" stroke="url(#bd)" stroke-width="1"/>
+</svg>
